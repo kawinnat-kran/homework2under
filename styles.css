@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-image: url(https://images.pexels.com/photos/2078266/pexels-photo-2078266.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 100% 0%;
+  color: white;
+}
+
+.home {
+  text-align: right;
+  padding-right: 300px;
+}
+.home a {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  opacity: 0.8;
+}
+
+.under {
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 32px;
+  margin-top: 150px;
+  letter-spacing: 4px;
+}
+
+.cont {
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 32px;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+}
+
+.p1 {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+}
+
+table {
+  border-collapse: collapse;
+  margin: 0 auto;
+  width: 340px;
+  height: 15px;
+}
+
+.bar1 {
+  color: #a3d2e2;
+  background-color: #a3d2e2;
+  width: 80%;
+  height: 15px;
+}
+
+.bar2 {
+  background-color: white;
+}
+
+.bar0 {
+  box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
+}
+
+button {
+  background-color: #a3d2e2;
+  border-style: none;
+  width: 100px;
+  height: 36px;
+}
+.button {
+  text-align: center;
+  margin-top: 64px;
+  margin-bottom: 32px;
+}
+
+.logo {
+  text-align: center;
+  font-size: 36px;
+  opacity: 0.8;
+}
+
+.logo i {
+  border: 2px solid white;
+  border-radius: 50%;
+  opacity: 0.8;
+  padding: 4px;
+  margin: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+hr {
+  width: 70%;
+  margin: 0 auto;
+  opacity: 0.5;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  opacity: 0.5;
+  text-align: center;
+}
